@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AspireMetrics.UrlShorten.AppHost/AspireMetrics.UrlShorten.AppHost.csproj" />
+  <Project Path="AspireMetrics.UrlShorten.ServiceDefaults/AspireMetrics.UrlShorten.ServiceDefaults.csproj" />
+  <Project Path="AspireMetrics.UrlShorten/AspireMetrics.UrlShorten.csproj" />
+</Solution>
